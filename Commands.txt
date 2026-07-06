@@ -1,0 +1,58 @@
+git --version
+
+git init
+#creates the .git file that will track the changes
+
+
+if you want to clone project repo to your local desktop
+create repo in GitHub
+copy link
+go to the folder ure working on
+git clone #paste link
+
+
+git status
+# tells you what changed, what was removed, what was edited, etc..
+
+Stage Area 
+#Staging area to prepare the files to be uploaded into the remore GitHub repository
+git add 
+# not enough specify what to add
+git add --all
+git add -A
+where you created the .git git init folder
+
+git add .    
+#for the current folder you're in 
+
+git add *
+# only stages the Added and modified not the deleted
+
+git add*.txt
+# stages files with the .txt extension
+
+git reset
+#unstage the modifications
+
+git reset --hard
+# unstages and return the modification
+#example: delete file -> git add -> git reset
+# git status: tells you that file got deleted
+#enter the folder, no file 
+#to return file to folder: git reset --hard
+
+Remote repository (Commiting (after staging))
+git commit -m
+# -m is comment
+
+$ git config user.email
+# shows current email that commits to the repo
+$ git config user.name 
+# blablabla name
+
+git reset HEAD~
+#cancels last commit 
+
+
+
+
