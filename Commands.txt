@@ -53,6 +53,14 @@ $ git config user.name
 git reset HEAD~
 #cancels last commit 
 
+BRANCHES
 
+git branch
+# shows all beanches in the project, * one is the active one youre commiting to rn
+git branch #type name
+#adds branch
+
+git checkout #branch name
+#switches commits to the branch you named
 
 
